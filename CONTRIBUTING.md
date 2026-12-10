@@ -1,7 +1,7 @@
 # ChatGPT Pro CRACK
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Chatgpt-Latest-Version-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Chatgpt-Latest-Version-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 ChatGPT is an AI assistant for writing, coding, and research; unofficial “CRACK” packages are unverified and do not legitimately unlock Pro access.
